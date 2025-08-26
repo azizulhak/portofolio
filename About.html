@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AZIZUL – About</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">AZIZUL</a>
+
+      <nav class="menu">
+        <a href="Home.html">Home</a>
+        <a href="About.html" class="active">About</a>
+        <a href="Skill.html">Skills</a>
+        <a href="Work.html">Work</a>
+        <a href="Contact.html">Contact</a>
+      </nav>
+
+      <!-- hamburger (opsional, hanya untuk mobile) -->
+      <button class="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ABOUT -->
+    <section class="about container">
+      <div class="section-head">
+        <h2>About</h2>
+        <span class="underline"></span>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-photo">
+          <!-- pakai foto bebas/placeholder -->
+          <img src="img/WhatsApp Image 2025-08-21 at 09.15.00_d961e0d3.jpg" alt="Marlon portrait">
+        </div>
+
+        <div class="about-content">
+          <h3>I'am AZIZUL</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Voluptate cum expedita quo culpa tempora, assumenda, quis
+            fugiat ut voluptates soluta, aut earum nemo recusandae
+            cumque perferendis! Recusandae alias accusamus atque.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // sederhana: toggle menu saat mobile
+    const btn = document.querySelector('.hamburger');
+    const menu = document.querySelector('.menu');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('open');
+      btn.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
